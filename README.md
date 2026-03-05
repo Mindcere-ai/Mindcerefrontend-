@@ -1,0 +1,2 @@
+# Mindcerefrontend-
+Alzheimer detection project
